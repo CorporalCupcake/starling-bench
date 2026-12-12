@@ -1,5 +1,7 @@
 # HIGH-K · Two outcomes to predict
 
+[Read the first forecast and exclusions](HIGH-K.md) · Both trial outcomes pending.
+
 Will the glucose-only arm have fewer participants with low glucose? How
 much will potassium fall compared with the insulin–dextrose arm? We are
 registering [the experiment](protocols/high-k-v1.json) before generating

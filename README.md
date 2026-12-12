@@ -13,7 +13,7 @@ safety, select treatment or predict an individual patient.
 | Question | Population | Endpoints | Status |
 | --- | --- | ---: | --- |
 | [How does circulation change after saline?](physiology/README.md) | Two groups of 24 and 12 healthy adults | 12 paired changes | Registered privately before execution. Public release during execution. |
-| [How do two treatments for elevated potassium compare?](trials/README.md) | 16 invented adults screened against HIGH-K criteria | 2 arm differences | Registered before simulation. Human readout pending. |
+| [How do two treatments for elevated potassium compare?](trials/README.md) | 16 invented adults screened against HIGH-K criteria | 2 arm differences | [First forecast](trials/HIGH-K.md) issued before known readout. Both outcomes pending. |
 
 ## Check the observations
 
