@@ -3,6 +3,8 @@
 A model-neutral test of changes in circulation after an intervention.
 Research and education only. No participant records or clinical recommendations.
 
+[See the four-model result](RESULTS.md) · [Get the scores](results/saline-v1.json) · [Build the adapters](adapters/README.md)
+
 ## Registration 1 · 12 December 2026
 
 The [protocol](protocols/saline-v1.json) fixes the cases, releases, published

@@ -1,0 +1,93 @@
+{
+  "name": "Pulse",
+  "release": "5e29e5b13710a08cec90874be7d36ecb192ebcda",
+  "protocol_sha256": "1969a23a706decb7c42cbd86f9eaafa57681dc2a1c1a7e0b4d70a10d73f27274",
+  "profiles": {
+    "echo-m": {
+      "status": "ok",
+      "warnings": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.5054 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "events": [
+        "[INFO] [0(s)] [Event Stabilizing 1]  Engine is stabilizing",
+        "[INFO] [319.64(s)] [Event Stabilizing 0]  Engine completed stabilizing",
+        "[INFO] [119.9(s)] Stomach is out of Sodium",
+        "[INFO] [3297.1(s)] [Event Bradycardia 1]  Patient has Bradycardia"
+      ],
+      "before": {
+        "hr": 70.74484599267106,
+        "sbp": 114.38504077446177,
+        "dbp": 73.47244574590901,
+        "map": 95.31522906653286,
+        "co": 5.729439780050379,
+        "sv": 80.98738077179405
+      },
+      "after": {
+        "hr": 34.63477726001663,
+        "sbp": 149.5769062603262,
+        "dbp": 48.584538989796,
+        "map": 97.60205656350293,
+        "co": 7.9495359782852155,
+        "sv": 229.52467453753158
+      }
+    },
+    "catheter-m": {
+      "status": "ok",
+      "warnings": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 28.7352 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "events": [
+        "[INFO] [0(s)] [Event Stabilizing 1]  Engine is stabilizing",
+        "[INFO] [331.9(s)] [Event Stabilizing 0]  Engine completed stabilizing",
+        "[INFO] [119.9(s)] Stomach is out of Sodium",
+        "[INFO] [3582.82(s)] [Event Bradycardia 1]  Patient has Bradycardia"
+      ],
+      "before": {
+        "hr": 70.94175780230063,
+        "sbp": 114.87193281034098,
+        "dbp": 73.10435468966537,
+        "map": 95.34527379996256,
+        "co": 5.806320289183589,
+        "sv": 81.84629855612755
+      },
+      "after": {
+        "hr": 37.162771525157,
+        "sbp": 146.0336294786524,
+        "dbp": 50.088920475239235,
+        "map": 97.45078355565957,
+        "co": 7.88194372564017,
+        "sv": 212.0924624877496
+      }
+    },
+    "catheter-f": {
+      "status": "ok",
+      "warnings": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 28.7352 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "events": [
+        "[INFO] [0(s)] [Event Stabilizing 1]  Engine is stabilizing",
+        "[INFO] [328.04(s)] [Event Stabilizing 0]  Engine completed stabilizing",
+        "[INFO] [82.8(s)] [Event Antidiuresis 1]  Patient has Antidiuresis",
+        "[INFO] [119.9(s)] Stomach is out of Sodium",
+        "[INFO] [1808.6(s)] [Event Antidiuresis 0]  Patient no longer is in Antidiuresis",
+        "[INFO] [3403.78(s)] [Event Bradycardia 1]  Patient has Bradycardia"
+      ],
+      "before": {
+        "hr": 70.61353510321972,
+        "sbp": 114.44434320665343,
+        "dbp": 73.66986665573306,
+        "map": 95.26555226989782,
+        "co": 5.311280046852607,
+        "sv": 75.21617546960104
+      },
+      "after": {
+        "hr": 35.1031395930639,
+        "sbp": 147.1589656879902,
+        "dbp": 49.57035867299302,
+        "map": 97.5070189582081,
+        "co": 7.283528979218413,
+        "sv": 207.48938880263518
+      }
+    }
+  }
+}

@@ -1,0 +1,842 @@
+{
+  "comparisons": [
+    {
+      "events": {},
+      "groups": {
+        "catheter": {
+          "inside": 1,
+          "mean_error_pp": 12.469901893215003,
+          "mean_error_sem": 3.115924859612605,
+          "scored": 6,
+          "sign_matches": 4,
+          "total": 6
+        },
+        "echo": {
+          "inside": 2,
+          "mean_error_pp": 5.3812950419471415,
+          "mean_error_sem": 2.974293614417745,
+          "scored": 6,
+          "sign_matches": 4,
+          "total": 6
+        }
+      },
+      "name": "Starling",
+      "release": "be5aebc1afe55e122703b2edef069d8d54a0adbc",
+      "results": [
+        {
+          "error_pp": 4.250955242620868,
+          "error_sem": 2.237344864537299,
+          "group": "echo",
+          "high_pct": 3.9111,
+          "low_pct": -3.9511,
+          "mean_pct": -0.02,
+          "passed": false,
+          "predicted_pct": -4.270955242620868,
+          "same_direction": true,
+          "sem_pct": 1.9,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 4.1530615459160245,
+          "error_sem": 2.185821866271592,
+          "group": "echo",
+          "high_pct": 3.8311,
+          "low_pct": -4.0311,
+          "mean_pct": -0.1,
+          "passed": false,
+          "predicted_pct": 4.053061545916025,
+          "same_direction": false,
+          "sem_pct": 1.9,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 2.3004613892038708,
+          "error_sem": 1.5336409261359139,
+          "group": "echo",
+          "high_pct": -0.3965,
+          "low_pct": -6.6035,
+          "mean_pct": -3.5,
+          "passed": true,
+          "predicted_pct": -1.1995386107961292,
+          "same_direction": true,
+          "sem_pct": 1.5,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 1.8626819263137568,
+          "error_sem": 1.4328322510105822,
+          "group": "echo",
+          "high_pct": 1.4897,
+          "low_pct": -3.8897,
+          "mean_pct": -1.2,
+          "passed": true,
+          "predicted_pct": 0.6626819263137569,
+          "same_direction": false,
+          "sem_pct": 1.3,
+          "signal": "map"
+        },
+        {
+          "error_pp": 12.196895178376352,
+          "error_sem": 5.082039657656813,
+          "group": "echo",
+          "high_pct": 19.6656,
+          "low_pct": 9.7344,
+          "mean_pct": 14.7,
+          "passed": false,
+          "predicted_pct": 2.503104821623648,
+          "same_direction": true,
+          "sem_pct": 2.4,
+          "signal": "co"
+        },
+        {
+          "error_pp": 7.5237149692519765,
+          "error_sem": 5.374082120894269,
+          "group": "echo",
+          "high_pct": 17.4966,
+          "low_pct": 11.7034,
+          "mean_pct": 14.6,
+          "passed": false,
+          "predicted_pct": 7.076285030748023,
+          "same_direction": true,
+          "sem_pct": 1.4,
+          "signal": "sv"
+        },
+        {
+          "error_pp": 10.489739309195873,
+          "error_sem": 2.9970683740559636,
+          "group": "catheter",
+          "high_pct": 13.4035,
+          "low_pct": -2.0035,
+          "mean_pct": 5.7,
+          "passed": false,
+          "predicted_pct": -4.789739309195873,
+          "same_direction": false,
+          "sem_pct": 3.5,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 1.9670563669653907,
+          "error_sem": 1.0928090927585503,
+          "group": "catheter",
+          "high_pct": 9.8618,
+          "low_pct": 1.9382,
+          "mean_pct": 5.9,
+          "passed": true,
+          "predicted_pct": 3.9329436330346095,
+          "same_direction": true,
+          "sem_pct": 1.8,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 10.693222146676407,
+          "error_sem": 3.5644073822254687,
+          "group": "catheter",
+          "high_pct": 16.203,
+          "low_pct": 2.997,
+          "mean_pct": 9.6,
+          "passed": false,
+          "predicted_pct": -1.0932221466764058,
+          "same_direction": false,
+          "sem_pct": 3.0,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 7.093203718685616,
+          "error_sem": 3.2241835084934616,
+          "group": "catheter",
+          "high_pct": 12.6422,
+          "low_pct": 2.9578,
+          "mean_pct": 7.8,
+          "passed": false,
+          "predicted_pct": 0.7067962813143842,
+          "same_direction": true,
+          "sem_pct": 2.2,
+          "signal": "map"
+        },
+        {
+          "error_pp": 28.296341872855542,
+          "error_sem": 4.353283365054699,
+          "group": "catheter",
+          "high_pct": 44.3065,
+          "low_pct": 15.6935,
+          "mean_pct": 30.0,
+          "passed": false,
+          "predicted_pct": 1.703658127144456,
+          "same_direction": true,
+          "sem_pct": 6.5,
+          "signal": "co"
+        },
+        {
+          "error_pp": 16.279847944911186,
+          "error_sem": 3.463797435087486,
+          "group": "catheter",
+          "high_pct": 33.4447,
+          "low_pct": 12.7553,
+          "mean_pct": 23.1,
+          "passed": false,
+          "predicted_pct": 6.820152055088815,
+          "same_direction": true,
+          "sem_pct": 4.7,
+          "signal": "sv"
+        }
+      ],
+      "status": "registered",
+      "summary": {
+        "inside": 3,
+        "mean_error_pp": 8.925598467581072,
+        "mean_error_sem": 3.0451092370151747,
+        "scored": 12,
+        "sign_matches": 8,
+        "total": 12
+      },
+      "warnings": {}
+    },
+    {
+      "events": {
+        "catheter-f": [
+          "[INFO] [0(s)] [Event Stabilizing 1]  Engine is stabilizing",
+          "[INFO] [328.04(s)] [Event Stabilizing 0]  Engine completed stabilizing",
+          "[INFO] [82.8(s)] [Event Antidiuresis 1]  Patient has Antidiuresis",
+          "[INFO] [119.9(s)] Stomach is out of Sodium",
+          "[INFO] [1808.6(s)] [Event Antidiuresis 0]  Patient no longer is in Antidiuresis",
+          "[INFO] [3403.78(s)] [Event Bradycardia 1]  Patient has Bradycardia"
+        ],
+        "catheter-m": [
+          "[INFO] [0(s)] [Event Stabilizing 1]  Engine is stabilizing",
+          "[INFO] [331.9(s)] [Event Stabilizing 0]  Engine completed stabilizing",
+          "[INFO] [119.9(s)] Stomach is out of Sodium",
+          "[INFO] [3582.82(s)] [Event Bradycardia 1]  Patient has Bradycardia"
+        ],
+        "echo-m": [
+          "[INFO] [0(s)] [Event Stabilizing 1]  Engine is stabilizing",
+          "[INFO] [319.64(s)] [Event Stabilizing 0]  Engine completed stabilizing",
+          "[INFO] [119.9(s)] Stomach is out of Sodium",
+          "[INFO] [3297.1(s)] [Event Bradycardia 1]  Patient has Bradycardia"
+        ]
+      },
+      "groups": {
+        "catheter": {
+          "inside": 1,
+          "mean_error_pp": 45.12912652999223,
+          "mean_error_sem": 12.497696547590833,
+          "scored": 6,
+          "sign_matches": 4,
+          "total": 6
+        },
+        "echo": {
+          "inside": 0,
+          "mean_error_pp": 51.45312028940484,
+          "mean_error_sem": 32.785784452221264,
+          "scored": 6,
+          "sign_matches": 4,
+          "total": 6
+        }
+      },
+      "name": "Pulse",
+      "release": "5e29e5b13710a08cec90874be7d36ecb192ebcda",
+      "results": [
+        {
+          "error_pp": 51.02268477225227,
+          "error_sem": 26.85404461697488,
+          "group": "echo",
+          "high_pct": 3.9111,
+          "low_pct": -3.9511,
+          "mean_pct": -0.02,
+          "passed": false,
+          "predicted_pct": -51.042684772252265,
+          "same_direction": true,
+          "sem_pct": 1.9,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 30.86614323655647,
+          "error_sem": 16.245338545556038,
+          "group": "echo",
+          "high_pct": 3.8311,
+          "low_pct": -4.0311,
+          "mean_pct": -0.1,
+          "passed": false,
+          "predicted_pct": 30.76614323655647,
+          "same_direction": false,
+          "sem_pct": 1.9,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 30.373796500777004,
+          "error_sem": 20.24919766718467,
+          "group": "echo",
+          "high_pct": -0.3965,
+          "low_pct": -6.6035,
+          "mean_pct": -3.5,
+          "passed": false,
+          "predicted_pct": -33.873796500777004,
+          "same_direction": true,
+          "sem_pct": 1.5,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 3.599225726430135,
+          "error_sem": 2.7686351741770268,
+          "group": "echo",
+          "high_pct": 1.4897,
+          "low_pct": -3.8897,
+          "mean_pct": -1.2,
+          "passed": false,
+          "predicted_pct": 2.3992257264301347,
+          "same_direction": false,
+          "sem_pct": 1.3,
+          "signal": "map"
+        },
+        {
+          "error_pp": 24.04892281729009,
+          "error_sem": 10.020384507204204,
+          "group": "echo",
+          "high_pct": 19.6656,
+          "low_pct": 9.7344,
+          "mean_pct": 14.7,
+          "passed": false,
+          "predicted_pct": 38.748922817290094,
+          "same_direction": true,
+          "sem_pct": 2.4,
+          "signal": "co"
+        },
+        {
+          "error_pp": 168.8079486831231,
+          "error_sem": 120.57710620223078,
+          "group": "echo",
+          "high_pct": 17.4966,
+          "low_pct": 11.7034,
+          "mean_pct": 14.6,
+          "passed": false,
+          "predicted_pct": 183.4079486831231,
+          "same_direction": true,
+          "sem_pct": 1.4,
+          "signal": "sv"
+        },
+        {
+          "error_pp": 54.20618737890593,
+          "error_sem": 15.487482108258837,
+          "group": "catheter",
+          "high_pct": 13.4035,
+          "low_pct": -2.0035,
+          "mean_pct": 5.7,
+          "passed": false,
+          "predicted_pct": -48.50618737890593,
+          "same_direction": false,
+          "sem_pct": 3.5,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 21.713430777358763,
+          "error_sem": 12.063017098532645,
+          "group": "catheter",
+          "high_pct": 9.8618,
+          "low_pct": 1.9382,
+          "mean_pct": 5.9,
+          "passed": false,
+          "predicted_pct": 27.61343077735876,
+          "same_direction": true,
+          "sem_pct": 1.8,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 41.49293882954108,
+          "error_sem": 13.830979609847027,
+          "group": "catheter",
+          "high_pct": 16.203,
+          "low_pct": 2.997,
+          "mean_pct": 9.6,
+          "passed": false,
+          "predicted_pct": -31.89293882954108,
+          "same_direction": false,
+          "sem_pct": 3.0,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 5.543512716183614,
+          "error_sem": 2.5197785073561882,
+          "group": "catheter",
+          "high_pct": 12.6422,
+          "low_pct": 2.9578,
+          "mean_pct": 7.8,
+          "passed": false,
+          "predicted_pct": 2.256487283816386,
+          "same_direction": true,
+          "sem_pct": 2.2,
+          "signal": "map"
+        },
+        {
+          "error_pp": 6.20950871189121,
+          "error_sem": 0.9553090325986476,
+          "group": "catheter",
+          "high_pct": 44.3065,
+          "low_pct": 15.6935,
+          "mean_pct": 30.0,
+          "passed": true,
+          "predicted_pct": 36.20950871189121,
+          "same_direction": true,
+          "sem_pct": 6.5,
+          "signal": "co"
+        },
+        {
+          "error_pp": 141.60918076607277,
+          "error_sem": 30.129612928951655,
+          "group": "catheter",
+          "high_pct": 33.4447,
+          "low_pct": 12.7553,
+          "mean_pct": 23.1,
+          "passed": false,
+          "predicted_pct": 164.70918076607276,
+          "same_direction": true,
+          "sem_pct": 4.7,
+          "signal": "sv"
+        }
+      ],
+      "status": "registered",
+      "summary": {
+        "inside": 1,
+        "mean_error_pp": 48.291123409698535,
+        "mean_error_sem": 22.64174049990605,
+        "scored": 12,
+        "sign_matches": 8,
+        "total": 12
+      },
+      "warnings": {
+        "catheter-f": [
+          "[WARN] [0(s)] Patient Body Mass Index (BMI) of 28.7352 kg/m^2 is overweight. No guarantees of model validity."
+        ],
+        "catheter-m": [
+          "[WARN] [0(s)] Patient Body Mass Index (BMI) of 28.7352 kg/m^2 is overweight. No guarantees of model validity."
+        ],
+        "echo-m": [
+          "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.5054 kg/m^2 is overweight. No guarantees of model validity."
+        ]
+      }
+    },
+    {
+      "events": {
+        "catheter-f": [
+          "<INFO> [19m30s] [Event] 1170.06(s),  The patient is shivering",
+          "<INFO> [19m59s] Stomach is out of Sodium",
+          "<INFO> [20m51s] [Event] 1251.86(s),  Patient has entered state : RespiratoryAlkalosis",
+          "<INFO> [25m7s] [Event] 1507.22(s),  The patient is in a state of metabolic alkalosis"
+        ],
+        "catheter-m": [
+          "<INFO> [19m59s] Stomach is out of Sodium",
+          "<INFO> [39m18s] [Event] 2358.68(s),  The patient is shivering",
+          "<INFO> [57m11s] [Event] 3431.08(s),  The patient is in a state of metabolic alkalosis"
+        ],
+        "echo-m": [
+          "<INFO> [18m39s] [Event] 1119.94(s),  The patient is shivering",
+          "<INFO> [19m59s] Stomach is out of Sodium",
+          "<INFO> [51m20s] [Event] 3080.3(s),  The patient is in a state of metabolic alkalosis"
+        ]
+      },
+      "groups": {
+        "catheter": {
+          "inside": 2,
+          "mean_error_pp": 15.405485914290047,
+          "mean_error_sem": 4.5567913790635775,
+          "scored": 6,
+          "sign_matches": 5,
+          "total": 6
+        },
+        "echo": {
+          "inside": 0,
+          "mean_error_pp": 21.79879204482011,
+          "mean_error_sem": 13.287660127469842,
+          "scored": 6,
+          "sign_matches": 3,
+          "total": 6
+        }
+      },
+      "name": "BioGears",
+      "release": "c5227b63888a7b600087f6aeff7c5649d9b7e8f9",
+      "results": [
+        {
+          "error_pp": 15.993917190141655,
+          "error_sem": 8.417851152706135,
+          "group": "echo",
+          "high_pct": 3.9111,
+          "low_pct": -3.9511,
+          "mean_pct": -0.02,
+          "passed": false,
+          "predicted_pct": -16.013917190141655,
+          "same_direction": true,
+          "sem_pct": 1.9,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 20.310904760047016,
+          "error_sem": 10.689949873708954,
+          "group": "echo",
+          "high_pct": 3.8311,
+          "low_pct": -4.0311,
+          "mean_pct": -0.1,
+          "passed": false,
+          "predicted_pct": 20.210904760047015,
+          "same_direction": false,
+          "sem_pct": 1.9,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 4.3636729156469025,
+          "error_sem": 2.9091152770979347,
+          "group": "echo",
+          "high_pct": -0.3965,
+          "low_pct": -6.6035,
+          "mean_pct": -3.5,
+          "passed": false,
+          "predicted_pct": 0.8636729156469023,
+          "same_direction": false,
+          "sem_pct": 1.5,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 13.594153414339164,
+          "error_sem": 10.457041087953204,
+          "group": "echo",
+          "high_pct": 1.4897,
+          "low_pct": -3.8897,
+          "mean_pct": -1.2,
+          "passed": false,
+          "predicted_pct": 12.394153414339165,
+          "same_direction": false,
+          "sem_pct": 1.3,
+          "signal": "map"
+        },
+        {
+          "error_pp": 24.905518238524756,
+          "error_sem": 10.377299266051981,
+          "group": "echo",
+          "high_pct": 19.6656,
+          "low_pct": 9.7344,
+          "mean_pct": 14.7,
+          "passed": false,
+          "predicted_pct": 39.60551823852475,
+          "same_direction": true,
+          "sem_pct": 2.4,
+          "signal": "co"
+        },
+        {
+          "error_pp": 51.62458575022117,
+          "error_sem": 36.874704107300836,
+          "group": "echo",
+          "high_pct": 17.4966,
+          "low_pct": 11.7034,
+          "mean_pct": 14.6,
+          "passed": false,
+          "predicted_pct": 66.22458575022118,
+          "same_direction": true,
+          "sem_pct": 1.4,
+          "signal": "sv"
+        },
+        {
+          "error_pp": 21.15101607363723,
+          "error_sem": 6.043147449610637,
+          "group": "catheter",
+          "high_pct": 13.4035,
+          "low_pct": -2.0035,
+          "mean_pct": 5.7,
+          "passed": false,
+          "predicted_pct": -15.45101607363723,
+          "same_direction": false,
+          "sem_pct": 3.5,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 13.192612365011607,
+          "error_sem": 7.329229091673115,
+          "group": "catheter",
+          "high_pct": 9.8618,
+          "low_pct": 1.9382,
+          "mean_pct": 5.9,
+          "passed": false,
+          "predicted_pct": 19.092612365011608,
+          "same_direction": true,
+          "sem_pct": 1.8,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 9.010111473429376,
+          "error_sem": 3.003370491143125,
+          "group": "catheter",
+          "high_pct": 16.203,
+          "low_pct": 2.997,
+          "mean_pct": 9.6,
+          "passed": false,
+          "predicted_pct": 0.5898885265706244,
+          "same_direction": true,
+          "sem_pct": 3.0,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 3.794637730877335,
+          "error_sem": 1.7248353322169703,
+          "group": "catheter",
+          "high_pct": 12.6422,
+          "low_pct": 2.9578,
+          "mean_pct": 7.8,
+          "passed": true,
+          "predicted_pct": 11.594637730877334,
+          "same_direction": true,
+          "sem_pct": 2.2,
+          "signal": "map"
+        },
+        {
+          "error_pp": 6.701348575342507,
+          "error_sem": 1.0309767038988473,
+          "group": "catheter",
+          "high_pct": 44.3065,
+          "low_pct": 15.6935,
+          "mean_pct": 30.0,
+          "passed": true,
+          "predicted_pct": 36.70134857534251,
+          "same_direction": true,
+          "sem_pct": 6.5,
+          "signal": "co"
+        },
+        {
+          "error_pp": 38.58318926744223,
+          "error_sem": 8.209189205838772,
+          "group": "catheter",
+          "high_pct": 33.4447,
+          "low_pct": 12.7553,
+          "mean_pct": 23.1,
+          "passed": false,
+          "predicted_pct": 61.68318926744223,
+          "same_direction": true,
+          "sem_pct": 4.7,
+          "signal": "sv"
+        }
+      ],
+      "status": "registered",
+      "summary": {
+        "inside": 2,
+        "mean_error_pp": 18.60213897955508,
+        "mean_error_sem": 8.922225753266709,
+        "scored": 12,
+        "sign_matches": 8,
+        "total": 12
+      },
+      "warnings": {
+        "catheter-f": [
+          "<WARNING> [0s] Multiple Renal Clearances specified, but not the same. RenalDynamics will override Systemic.",
+          "<WARNING> [0s] Patient Body Mass Index (BMI) of 28.735163 kg/m^2 is overweight. No guarantees of model validity.",
+          "<WARNING> [2m29s] We have passed required and optional convergence criteria.",
+          "<WARNING> [3m44s] We have passed required and optional convergence criteria."
+        ],
+        "catheter-m": [
+          "<WARNING> [0s] Multiple Renal Clearances specified, but not the same. RenalDynamics will override Systemic.",
+          "<WARNING> [0s] Patient Body Mass Index (BMI) of 28.735163 kg/m^2 is overweight. No guarantees of model validity.",
+          "<WARNING> [1m59s] We have passed required and optional convergence criteria.",
+          "<WARNING> [2m39s] We have passed required and optional convergence criteria."
+        ],
+        "echo-m": [
+          "<WARNING> [0s] Multiple Renal Clearances specified, but not the same. RenalDynamics will override Systemic.",
+          "<WARNING> [0s] Patient Body Mass Index (BMI) of 25.505371 kg/m^2 is overweight. No guarantees of model validity.",
+          "<WARNING> [1m31s] We have passed required and optional convergence criteria.",
+          "<WARNING> [2m11s] We have passed required and optional convergence criteria."
+        ]
+      }
+    },
+    {
+      "events": {},
+      "groups": {
+        "catheter": {
+          "inside": 1,
+          "mean_error_pp": 13.683333333333334,
+          "mean_error_sem": 3.530346997368274,
+          "scored": 6,
+          "sign_matches": 0,
+          "total": 6
+        },
+        "echo": {
+          "inside": 3,
+          "mean_error_pp": 5.6866666666666665,
+          "mean_error_sem": 3.312189929953088,
+          "scored": 6,
+          "sign_matches": 0,
+          "total": 6
+        }
+      },
+      "name": "No change",
+      "release": "constant-zero-response-v1",
+      "results": [
+        {
+          "error_pp": 0.02,
+          "error_sem": 0.010526315789473684,
+          "group": "echo",
+          "high_pct": 3.9111,
+          "low_pct": -3.9511,
+          "mean_pct": -0.02,
+          "passed": true,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 1.9,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 0.1,
+          "error_sem": 0.05263157894736842,
+          "group": "echo",
+          "high_pct": 3.8311,
+          "low_pct": -4.0311,
+          "mean_pct": -0.1,
+          "passed": true,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 1.9,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 3.5,
+          "error_sem": 2.3333333333333335,
+          "group": "echo",
+          "high_pct": -0.3965,
+          "low_pct": -6.6035,
+          "mean_pct": -3.5,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 1.5,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 1.2,
+          "error_sem": 0.9230769230769231,
+          "group": "echo",
+          "high_pct": 1.4897,
+          "low_pct": -3.8897,
+          "mean_pct": -1.2,
+          "passed": true,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 1.3,
+          "signal": "map"
+        },
+        {
+          "error_pp": 14.7,
+          "error_sem": 6.125,
+          "group": "echo",
+          "high_pct": 19.6656,
+          "low_pct": 9.7344,
+          "mean_pct": 14.7,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 2.4,
+          "signal": "co"
+        },
+        {
+          "error_pp": 14.6,
+          "error_sem": 10.428571428571429,
+          "group": "echo",
+          "high_pct": 17.4966,
+          "low_pct": 11.7034,
+          "mean_pct": 14.6,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 1.4,
+          "signal": "sv"
+        },
+        {
+          "error_pp": 5.7,
+          "error_sem": 1.6285714285714286,
+          "group": "catheter",
+          "high_pct": 13.4035,
+          "low_pct": -2.0035,
+          "mean_pct": 5.7,
+          "passed": true,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 3.5,
+          "signal": "hr"
+        },
+        {
+          "error_pp": 5.9,
+          "error_sem": 3.2777777777777777,
+          "group": "catheter",
+          "high_pct": 9.8618,
+          "low_pct": 1.9382,
+          "mean_pct": 5.9,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 1.8,
+          "signal": "sbp"
+        },
+        {
+          "error_pp": 9.6,
+          "error_sem": 3.2,
+          "group": "catheter",
+          "high_pct": 16.203,
+          "low_pct": 2.997,
+          "mean_pct": 9.6,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 3.0,
+          "signal": "dbp"
+        },
+        {
+          "error_pp": 7.8,
+          "error_sem": 3.5454545454545454,
+          "group": "catheter",
+          "high_pct": 12.6422,
+          "low_pct": 2.9578,
+          "mean_pct": 7.8,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 2.2,
+          "signal": "map"
+        },
+        {
+          "error_pp": 30.0,
+          "error_sem": 4.615384615384615,
+          "group": "catheter",
+          "high_pct": 44.3065,
+          "low_pct": 15.6935,
+          "mean_pct": 30.0,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 6.5,
+          "signal": "co"
+        },
+        {
+          "error_pp": 23.1,
+          "error_sem": 4.914893617021277,
+          "group": "catheter",
+          "high_pct": 33.4447,
+          "low_pct": 12.7553,
+          "mean_pct": 23.1,
+          "passed": false,
+          "predicted_pct": 0.0,
+          "same_direction": false,
+          "sem_pct": 4.7,
+          "signal": "sv"
+        }
+      ],
+      "status": "registered",
+      "summary": {
+        "inside": 4,
+        "mean_error_pp": 9.685,
+        "mean_error_sem": 3.421268463660681,
+        "scored": 12,
+        "sign_matches": 0,
+        "total": 12
+      },
+      "warnings": {}
+    }
+  ],
+  "protocol_sha256": "1969a23a706decb7c42cbd86f9eaafa57681dc2a1c1a7e0b4d70a10d73f27274",
+  "study": "saline-v1",
+  "submission_sha256": {
+    "BioGears": "66370de8b3ebd67d31e265b945e093c1339bf4ab406662dd3c7e461e7634c28c",
+    "Pulse": "1d14f0374530db8a96622d59951711143afcd2714bdbc30096389605a77a5df1",
+    "Starling": "c94f972de8af31d6354409cc43780855f7dddbf6544508e63e0536290a6c462e"
+  }
+}

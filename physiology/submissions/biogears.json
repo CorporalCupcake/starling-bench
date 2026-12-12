@@ -1,0 +1,98 @@
+{
+  "name": "BioGears",
+  "release": "c5227b63888a7b600087f6aeff7c5649d9b7e8f9",
+  "protocol_sha256": "1969a23a706decb7c42cbd86f9eaafa57681dc2a1c1a7e0b4d70a10d73f27274",
+  "profiles": {
+    "echo-m": {
+      "status": "ok",
+      "warnings": [
+        "<WARNING> [0s] Multiple Renal Clearances specified, but not the same. RenalDynamics will override Systemic.",
+        "<WARNING> [0s] Patient Body Mass Index (BMI) of 25.505371 kg/m^2 is overweight. No guarantees of model validity.",
+        "<WARNING> [1m31s] We have passed required and optional convergence criteria.",
+        "<WARNING> [2m11s] We have passed required and optional convergence criteria."
+      ],
+      "events": [
+        "<INFO> [18m39s] [Event] 1119.94(s),  The patient is shivering",
+        "<INFO> [19m59s] Stomach is out of Sodium",
+        "<INFO> [51m20s] [Event] 3080.3(s),  The patient is in a state of metabolic alkalosis"
+      ],
+      "before": {
+        "hr": 72.00900701102873,
+        "sbp": 115.16602992746157,
+        "dbp": 74.3740596113718,
+        "map": 96.04266940226037,
+        "co": 5.882073126190021,
+        "sv": 81.68524147665495
+      },
+      "after": {
+        "hr": 60.47754425883929,
+        "sbp": 138.44212655202807,
+        "dbp": 75.0164082205023,
+        "map": 107.9463451912031,
+        "co": 8.211698670986573,
+        "sv": 135.78095426363754
+      }
+    },
+    "catheter-m": {
+      "status": "ok",
+      "warnings": [
+        "<WARNING> [0s] Multiple Renal Clearances specified, but not the same. RenalDynamics will override Systemic.",
+        "<WARNING> [0s] Patient Body Mass Index (BMI) of 28.735163 kg/m^2 is overweight. No guarantees of model validity.",
+        "<WARNING> [1m59s] We have passed required and optional convergence criteria.",
+        "<WARNING> [2m39s] We have passed required and optional convergence criteria."
+      ],
+      "events": [
+        "<INFO> [19m59s] Stomach is out of Sodium",
+        "<INFO> [39m18s] [Event] 2358.68(s),  The patient is shivering",
+        "<INFO> [57m11s] [Event] 3431.08(s),  The patient is in a state of metabolic alkalosis"
+      ],
+      "before": {
+        "hr": 72.14821298835598,
+        "sbp": 115.81340645140732,
+        "dbp": 74.66433637981011,
+        "map": 96.48355883473158,
+        "co": 5.925548299718909,
+        "sv": 82.13021576397513
+      },
+      "after": {
+        "hr": 60.95835504896178,
+        "sbp": 138.02813757951557,
+        "dbp": 75.24170650097061,
+        "map": 107.79271037388244,
+        "co": 8.10091321744122,
+        "sv": 132.89258233649124
+      }
+    },
+    "catheter-f": {
+      "status": "ok",
+      "warnings": [
+        "<WARNING> [0s] Multiple Renal Clearances specified, but not the same. RenalDynamics will override Systemic.",
+        "<WARNING> [0s] Patient Body Mass Index (BMI) of 28.735163 kg/m^2 is overweight. No guarantees of model validity.",
+        "<WARNING> [2m29s] We have passed required and optional convergence criteria.",
+        "<WARNING> [3m44s] We have passed required and optional convergence criteria."
+      ],
+      "events": [
+        "<INFO> [19m30s] [Event] 1170.06(s),  The patient is shivering",
+        "<INFO> [19m59s] Stomach is out of Sodium",
+        "<INFO> [20m51s] [Event] 1251.86(s),  Patient has entered state : RespiratoryAlkalosis",
+        "<INFO> [25m7s] [Event] 1507.22(s),  The patient is in a state of metabolic alkalosis"
+      ],
+      "before": {
+        "hr": 71.83330350960922,
+        "sbp": 115.29189549228629,
+        "dbp": 74.15456520962564,
+        "map": 95.97391755162352,
+        "co": 5.9260897229107,
+        "sv": 82.49780301581092
+      },
+      "after": {
+        "hr": 60.818411533431814,
+        "sbp": 137.09920441218807,
+        "dbp": 74.31999677900471,
+        "map": 106.85857206468756,
+        "co": 8.099826895269434,
+        "sv": 133.18050720244423
+      }
+    }
+  }
+}
