@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "saline-v1",
+  "design": "retrospective grouped physiology challenge",
+  "source": {
+    "doi": "10.1186/cc2844",
+    "pmid": "15153240",
+    "pmcid": "PMC468893",
+    "source_sha256": "5fe664617f2c57b37582d986a0cfb72f4de984142cf189a1bae69743c759b8c4",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC468893/fullTextXML",
+    "locator": "Materials and methods, group demographics, Tables 1 and 2 before, after and percentage change"
+  },
+  "comparators": [
+    {"name": "Starling", "release": "be5aebc1afe55e122703b2edef069d8d54a0adbc"},
+    {"name": "Pulse", "release": "5e29e5b13710a08cec90874be7d36ecb192ebcda"},
+    {"name": "BioGears", "release": "c5227b63888a7b600087f6aeff7c5649d9b7e8f9"},
+    {"name": "No change", "release": "constant-zero-response-v1"}
+  ],
+  "exposure": {
+    "rest_min": 20,
+    "posture": "supine",
+    "oral_intake": false,
+    "fluid": "0.9% sodium chloride",
+    "route": "intravenous",
+    "volume_ml": 3000,
+    "duration_min": 180
+  },
+  "signals": [
+    {"id": "hr", "label": "Heart rate", "unit": "beats/min", "row": "HR"},
+    {"id": "sbp", "label": "Systolic pressure", "unit": "mmHg", "row": "SBP"},
+    {"id": "dbp", "label": "Diastolic pressure", "unit": "mmHg", "row": "DBP"},
+    {"id": "map", "label": "Mean arterial pressure", "unit": "mmHg", "row": "MAP"},
+    {"id": "co", "label": "Cardiac output", "unit": "L/min", "study_unit": "L/min/m2", "row": "CI"},
+    {"id": "sv", "label": "Stroke volume", "unit": "mL", "study_unit": "mL/m2", "row": "SVI"}
+  ],
+  "observed_fields": ["before_mean", "before_sem", "after_mean", "after_sem", "change_pct", "change_sem_pct"],
+  "groups": [
+    {
+      "id": "echo",
+      "table": "T1",
+      "n": 24,
+      "t_975": 2.069,
+      "profiles": [
+        {"id": "echo-m", "members": 24, "age_years": 27.8, "sex": "male", "height_cm": 173.3, "weight_kg": 76.6}
+      ],
+      "observed": {
+        "hr": [64.4, 1.8, 64.1, 2.0, -0.02, 1.9],
+        "sbp": [115.4, 2.2, 115.2, 2.7, -0.1, 1.9],
+        "dbp": [59.3, 1.8, 57.3, 1.8, -3.5, 1.5],
+        "map": [80.7, 1.8, 79.6, 1.9, -1.2, 1.3],
+        "co": [2.90, 0.07, 3.32, 0.09, 14.7, 2.4],
+        "sv": [47.5, 1.0, 54.3, 1.2, 14.6, 1.4]
+      }
+    },
+    {
+      "id": "catheter",
+      "table": "T2",
+      "n": 12,
+      "t_975": 2.201,
+      "profiles": [
+        {"id": "catheter-m", "members": 8, "age_years": 30.9, "sex": "male", "height_cm": 173.3, "weight_kg": 86.3},
+        {"id": "catheter-f", "members": 4, "age_years": 30.9, "sex": "female", "height_cm": 173.3, "weight_kg": 86.3}
+      ],
+      "observed": {
+        "hr": [68.4, 3.4, 72.2, 4.1, 5.7, 3.5],
+        "sbp": [126.0, 4.7, 132.4, 4.2, 5.9, 1.8],
+        "dbp": [69.4, 2.8, 75.7, 2.8, 9.6, 3.0],
+        "map": [88.1, 3.3, 94.6, 3.0, 7.8, 2.2],
+        "co": [2.96, 0.12, 3.87, 0.29, 30.0, 6.5],
+        "sv": [44.0, 1.9, 54.1, 3.0, 23.1, 4.7]
+      }
+    }
+  ],
+  "score": {
+    "primary": "count_inside_inclusive_two_sided_95pct_t_interval_of_reported_mean_paired_percent_change",
+    "denominator": 12,
+    "secondary": ["absolute_error_percentage_points", "absolute_error_over_reported_sem", "direction"],
+    "missing": "fail the affected group endpoint if any required profile is missing or invalid",
+    "tie": "tie",
+    "inference": "descriptive_only"
+  }
+}
