@@ -1,0 +1,171 @@
+{
+  "id": "high-k-v1",
+  "registered_on": "2026-12-12",
+  "kind": "conditional trial forecast",
+  "trial": "ACTRN12625000617460",
+  "doi": "10.1080/07853890.2026.2701477",
+  "pmid": 42504062,
+  "source_sections": [
+    "Table 1",
+    "Intervention",
+    "Follow-up",
+    "Table 2",
+    "Outcomes",
+    "Statistical considerations",
+    "Trial status"
+  ],
+  "report_enrolled": 24,
+  "planned": 95,
+  "engine": {
+    "name": "Starling",
+    "revision": "2db121037994802dce14449b2bd625b303a92023"
+  },
+  "frame": {
+    "designed_n": 16,
+    "age_years": [
+      40,
+      70
+    ],
+    "sex": [
+      "female",
+      "male"
+    ],
+    "sizes_cm_kg": [
+      [
+        165,
+        60
+      ],
+      [
+        175,
+        80
+      ]
+    ],
+    "history": "advanced chronic kidney disease",
+    "potassium_excess_mmol": [
+      150,
+      200
+    ],
+    "onset_min": 1,
+    "time_constant_min": 180,
+    "screen_min": 360,
+    "feeding": "none",
+    "drinking": "none",
+    "diabetes": false,
+    "weighting": "Cartesian product, one equal vote per eligible matched profile",
+    "eligibility": {
+      "potassium_gt": 5.5,
+      "glucose_lte": 7.8,
+      "sbp_gte": 90,
+      "heart_rate_gte": 45,
+      "rhythms": [
+        "sinus",
+        "sinus_bradycardia",
+        "sinus_tachycardia"
+      ]
+    },
+    "strata": {
+      "potassium_gte": 6.5
+    }
+  },
+  "shared": [
+    {
+      "at_min": 0,
+      "over_min": 10,
+      "route": "nebulised",
+      "agent": "salbutamol",
+      "mg": 10
+    },
+    {
+      "at_min": 0,
+      "over_min": 10,
+      "route": "intravenous",
+      "agent": "calcium_gluconate",
+      "mmol": 2.2
+    }
+  ],
+  "arms": {
+    "glucose": [
+      {
+        "at_min": 0,
+        "over_min": 10,
+        "route": "intravenous",
+        "agent": "glucose_50",
+        "ml": 100
+      },
+      {
+        "at_min": 10,
+        "over_min": 120,
+        "route": "intravenous",
+        "agent": "glucose_10",
+        "ml": 250
+      }
+    ],
+    "idt": [
+      {
+        "at_min": 0,
+        "over_min": 10,
+        "route": "intravenous",
+        "agent": "glucose_50",
+        "ml": 50
+      },
+      {
+        "at_min": 0,
+        "over_min": 10,
+        "route": "intravenous",
+        "agent": "sodium_chloride_0_9",
+        "ml": 50
+      },
+      {
+        "at_min": 0,
+        "over_min": 10,
+        "route": "intravenous",
+        "agent": "insulin_soluble",
+        "units": 10
+      },
+      {
+        "at_min": 10,
+        "over_min": 120,
+        "route": "intravenous",
+        "agent": "sodium_chloride_0_9",
+        "ml": 250
+      }
+    ]
+  },
+  "estimands": {
+    "contrast": "glucose minus idt",
+    "hypoglycaemia": {
+      "unit": "risk difference",
+      "minutes": [
+        60,
+        120,
+        180,
+        240,
+        300,
+        360
+      ],
+      "event": "any value below cutoff",
+      "cutoff_mmol_l": 3.9
+    },
+    "potassium_reduction": {
+      "unit": "mmol/L",
+      "minutes": [
+        0,
+        120
+      ],
+      "summary": "mean of baseline minus follow-up"
+    },
+    "adjudication": "first public primary modified intention-to-treat report with both group identities and a between-group 95% interval for the relevant endpoint",
+    "score": "same sign including zero as its own category and prediction inside closed observed interval, for each endpoint",
+    "denominator": 2,
+    "successes_required": 2
+  },
+  "conditions": {
+    "rescue": false,
+    "dialysis": false,
+    "other_therapies": false,
+    "glucose_device_error": false,
+    "measured_population_weights": false
+  },
+  "attrition": "Pre-treatment ineligibility is the only exclusion. No replacement. One or more unknown eligibility results, no eligible profiles or any missing eligible pair at an endpoint precludes a primary prediction for that endpoint. Report observed counts, conditional summaries, warnings, failed pairs and times. No imputation.",
+  "timing": "Reclassify as retrospective if a public readout preceded the public forecast. Never edit a released prediction."
+}
